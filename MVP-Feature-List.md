@@ -12,7 +12,9 @@ Hosted on a live link that never sleeps
 Logged in users (with host privilege) can create Performances to advertise their music service (posting to be added)
 Performances will have:
 * Post Title
+* Artist Name
 * Post body
+* Spotify Playlist
 * Pictures
 * Location
 * Reviews related to it
