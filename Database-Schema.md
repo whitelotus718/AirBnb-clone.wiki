@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/whitelotus718/AirBnb-clone/blob/main/Database%20Schema.png)
+![](https://github.com/whitelotus718/AirBnb-clone/blob/main/Database%20Schema%20final.png)
