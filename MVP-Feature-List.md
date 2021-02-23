@@ -10,13 +10,13 @@ Hosted on a live link that never sleeps
 
 # 3. Performances
 Logged in users (with host privilege) can create Performances to advertise their music service (posting to be added)
-Performances will have:
-Post Title
-Post body
-Pictures
-Spotify Playlist (embed)
-Location
-Reviews related to performance
+## Performances will have:
+## Post Title
+## Post body
+## Pictures
+## Spotify Playlist (embed)
+## Location
+## Reviews related to performance
 
 # 4. Bookings
 Users are able to book a reservation for a performance within availability range.
